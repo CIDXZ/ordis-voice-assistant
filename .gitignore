@@ -1,0 +1,11 @@
+.env
+memory.db
+*.log
+__pycache__/
+*.pyc
+GPT-SoVITS*/
+ordis_voice*/
+cy_voice/
+*.wav
+*.pth
+*.ckpt
